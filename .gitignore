@@ -1,0 +1,28 @@
+# Local AI assistant instructions
+CLAUDE.md
+claude.md
+
+# CMake build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Generated executables
+autoguard
+
+# Compiled files and libraries
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
